@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliotech</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="Imagens/Conexão entre saber e tecnologia.png" type="image/png">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="#inicio"><img src="Imagens/Conexão entre saber e tecnologia.png" alt="Logo"></a>
+        </div>
+        <div class="card-livros">
+            <div id="pontuacao">Livros lidos: 0</div>
+            <div id="nivel">Leitor Iniciante</div>
+        </div>
+        <div class="logo-texto">
+            <h1>Bibliotech</h1>
+            <p>Descubra um universo de conhecimento ao alcance de um clique.</p>
+            <ul>
+                <li><a href="#sobrenos">Sobre Nós</a></li>
+                <li><a href="#maisconhecidos">Livros Famosos</a></li>
+                <li><a href="#avaliacoes">Avaliações</a></li>
+            </ul>
+            <section class="controls">
+                <input id="search" type="search" placeholder="Buscar por um título..." oninput="filtroinput()">
+            </section>
+        </div>
+    </header>
+    <div class="inicio-card show" id="inicioCard">
+        <h2 id="saudacao"></h2>
+        <select id="filtro">
+            <option value="">Selecione uma categoria</option>
+            <option value="Religiosos">Religiosos</option>
+            <option value="Romance">Romance</option>
+            <option value="Fantasia">Fantasia</option>
+            <option value="Poesia">Poesias</option>
+            <option value="Aventura">Aventura</option>
+        </select>
+        <div class="main">
+            <div id="livro-container" style="display: flex; justify-content: center; margin: 30px 0; gap: 30px"></div>
+            <div class="award-card">
+                <h4>Sistema de Recompensas</h4>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

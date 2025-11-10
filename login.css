@@ -1,0 +1,122 @@
+:root {
+            --cor-preto: #000000;
+            --cor-cinza-escuro: #2E2E2E;
+            --cor-cinza-claro: #D3D3D3;
+            --cor-branco: #FFFFFF;
+            --cor-vermelho: #FF4C4C;
+        }
+        * {
+            border: none;
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 20px;
+            background-color: var(--cor-cinza-claro);
+        }
+        .logo img {
+            width: 150px;
+            height: auto;
+            padding: 20px;
+            border-radius: 20%;
+            transition: 0.3s ease;
+        }
+
+        .logo img:hover{
+            transform: scale(1.1);
+        }
+        header {
+            background-color: var(--cor-preto);
+            color: var(--cor-branco);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px;
+            gap: 10px;
+            text-align: center;
+            margin: 0;
+        }
+        .logo-texto {
+            text-align: center;
+            flex-grow: 1;
+        }
+        .login-card, .register-card {
+            border: 1px solid var(--cor-preto);
+            background-color: var(--cor-cinza-escuro);
+            border-radius: 20px;
+            width: 550px;
+            margin: 100px auto;
+            text-align: center;
+            padding: 20px;
+            opacity: 0;
+            transform: translateY(-20px);
+            transition: all 0.5s ease-in-out;
+            position: absolute;
+            left: 50%;
+            top: 150px;
+            transform-origin: top center;
+            transform-style: preserve-3d;
+            pointer-events: none;
+        }
+        .login-card.show, .register-card.show {
+            opacity: 1;
+            transform: translate(-50%, 0);
+            pointer-events: auto;
+            position: absolute;
+        }
+        .login-card, .register-card {
+            transform: translate(-50%, -20px);
+        }
+        .login-card.show, .register-card.show {
+            transform: translate(-50%, 0);
+        }
+        button {
+            display: flex;
+            flex-direction: column;
+            border-radius: 40px;
+            margin: 10px auto;
+            height: 50px;
+            width: 200px;
+            padding: 15px;
+            font-size: 18px;
+            cursor: pointer;
+            background-color: var(--cor-branco);
+            color: var(--cor-preto);
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            background-color: var(--cor-cinza-claro);
+            width: 210px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 20px auto;
+            width: 80%;
+        }
+        input[type="user"], input[type="password"], input[type="text"], input[type="email"] {
+            border: 1px solid var(--cor-cinza-claro);
+            border-radius: 30px;
+            width: 100%;
+            height: 35px;
+            padding: 5px 10px;
+            font-size: 16px;
+        }
+        .checkbox {
+            display: flex;
+            align-items: center;
+            margin-top: 5px;
+            height: 30px;
+            gap: 10px;
+            color: var(--cor-branco);
+            font-size: 14px;
+        }
+        .checkbox input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
