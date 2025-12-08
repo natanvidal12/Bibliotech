@@ -21,17 +21,21 @@
             <h1>Bibliotech</h1>
             <p>Descubra um universo de conhecimento ao alcance de um clique.</p>
             <ul>
-                <li><a href="#sobrenos">Sobre Nós</a></li>
-                <li><a href="#maisconhecidos">Livros Famosos</a></li>
-                <li><a href="#avaliacoes">Avaliações</a></li>
+                <li><a href="#" onclick="trocarSection('inicio')">Início</a></li>
+                <li><a href="#" onclick="trocarSection('sobrenos')">Sobre Nós</a></li>
+                <li><a href="#" onclick="trocarSection('maisconhecidos')">Livros Famosos</a></li>
+                <li><a href="#" onclick="trocarSection('avaliacoes')">Avaliações</a></li>
             </ul>
+
             <section class="controls">
                 <input id="search" type="search" placeholder="Buscar por um título..." oninput="filtroinput()">
             </section>
         </div>
     </header>
-    <div class="inicio-card show" id="inicioCard">
+    <section id="inicio" class="section ativa">
+    <div class="inicio-card">
         <h2 id="saudacao"></h2>
+
         <select id="filtro">
             <option value="">Selecione uma categoria</option>
             <option value="Religiosos">Religiosos</option>
@@ -40,13 +44,110 @@
             <option value="Poesia">Poesias</option>
             <option value="Aventura">Aventura</option>
         </select>
+
         <div class="main">
-            <div id="livro-container" style="display: flex; justify-content: center; margin: 30px 0; gap: 30px"></div>
+            <div id="livro-container"></div>
+
             <div class="award-card">
-                <h4>Sistema de Recompensas</h4>
-            </div>
+    <h4>🏆 Progresso do Leitor</h4>
+
+    <div class="progress-box">
+        <div id="progress-bar"></div>
+    </div>
+
+    <p id="nivel-atual">Nível: Novato</p>
+
+    <div class="badges">
+        <div class="badge" data-pontos="1">🥉</div>
+        <div class="badge" data-pontos="3">🥈</div>
+        <div class="badge" data-pontos="6">🏅</div>
+        <div class="badge" data-pontos="10">🏆</div>
+    </div>
+</div>
+
         </div>
     </div>
+</section>
+
+<section id="sobrenos" class="section">
+  <div class="grid">
+    <div class="card section-card">
+      <h3>Nossa Missão</h3>
+      <p>
+        Tornar a leitura acessível, divertida e organizada para todos.
+        O Bibliotech conecta tecnologia, criatividade e conhecimento.
+      </p>
+    </div>
+
+    <div class="card section-card">
+      <h3>Nosso Objetivo</h3>
+      <p>
+        Incentivar pessoas a lerem mais, acompanharem seu progresso
+        e se sentirem motivadas através da gamificação.
+      </p>
+    </div>
+
+    <div class="card section-card">
+      <h3>Por que Bibliotech?</h3>
+      <p>
+        Porque o conhecimento precisa ser simples, bonito e próximo de você.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="maisconhecidos" class="section">
+  <h2 style="text-align:center;margin-bottom:20px;">Destaques da Semana</h2>
+
+  <div class="grid">
+    <div class="card section-card destaque">
+      <h3>A Sintonia Perfeita</h3>
+      <p>O romance mais lido da plataforma</p>
+    </div>
+
+    <div class="card section-card destaque">
+      <h3>Sombras de Eltarion</h3>
+      <p>O livro de aventura favorito dos leitores</p>
+    </div>
+
+    <div class="card section-card destaque">
+      <h3>Fragmentos do Cotidiano</h3>
+      <p>Poesia que está conquistando corações</p>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes" class="section">
+  <h2 style="text-align:center;margin-bottom:20px;">O que estão dizendo?</h2>
+
+  <div class="grid">
+    <div class="card section-card">
+      <p>⭐⭐⭐⭐⭐</p>
+      <strong>Ana</strong>
+      <p>"Simplesmente perfeito! Muito organizado."</p>
+    </div>
+
+    <div class="card section-card">
+      <p>⭐⭐⭐⭐</p>
+      <strong>Lucas</strong>
+      <p>"Interface linda e fácil de usar."</p>
+    </div>
+
+    <div class="card section-card">
+      <p>⭐⭐⭐⭐⭐</p>
+      <strong>Maria</strong>
+      <p>"Comecei a ler todo dia depois de usar."</p>
+    </div>
+
+    <div class="card section-card">
+      <p>⭐⭐⭐⭐⭐</p>
+      <strong>Rafael</strong>
+      <p>"Esse sistema de pontos é viciante 😂"</p>
+    </div>
+  </div>
+</section>
+
+
     <script src="script.js"></script>
 </body>
 </html>
