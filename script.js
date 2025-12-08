@@ -17,7 +17,7 @@ const Livros = [
         "Uma cantada desastrosa no Instagram. Um nerd que finalmente teve coragem. Uma garota que respondeu rindo. Natan e Alícia descobrem que o amor de verdade não precisa de roteiro - basta ser genuíno, mesmo que isso signifique mandar a pior cantada da história das redes sociais. Entre códigos e palavras, risadas e bobagens, eles provam que as melhores histórias de amor começam quando você é simplesmente você mesmo. 'Slk gata, você não é bobbie mas tá mó goods' - a mensagem que mudou tudo.",
         2025,
         "Romance",
-        "Livros/ASintoniaperfeita.pdf"
+        "Livros/ASintoniaperfeita.pd"
     ),
     new Livro("O Caminho da Luz",
         "ChatGPT",
