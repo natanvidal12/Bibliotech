@@ -32,7 +32,7 @@ function entrar(){
         alert("Digite um nome de usuário!");
     }else{
         localStorage.setItem('nomeusuario', login);
-        window.location.href = "index.html";
+        window.location.href = "home.html";
     }
 }
 
@@ -62,6 +62,6 @@ function registrar(){
         alert("Registre seu usuário antes de prosseguir!");
     }else{
         localStorage.setItem('nomeusuario', registrar);
-        window.location.href = "index.html";
+        window.location.href = "home.html";
     }
 }
